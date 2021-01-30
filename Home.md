@@ -54,11 +54,10 @@ QSPI FLASH: W25Q256 32MB
 
 Power supply topology diagram
 
-![power](images/power.png)
 
 block design
 
-![blockdesign](images/blockdesign.png)
+![](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/blockdesign.png)
 
 ##### 2. Software resources
 
@@ -88,19 +87,19 @@ The impedance version will be tested in March 2021, and the openwifi port is cur
 
 This is the PCB rendering
 
-![2](images/grade.png)
+![2](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/grade.png)
 
 This is the physical picture of the PCB
 
-![](images/IMG_8132.JPG)
+![](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/IMG_8132.JPG)
 
 This is the details of the PCB RF part
 
-![](images/IMG_8133.JPG)
+![](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/IMG_8133.JPG)
 
 Ethernet can work stably at 1000M (using single-arm routing for testing in the figure)
 
-![eth](images/500m.JPG)
+![eth](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/500m.JPG)
 
 AD9363 initializes the normal graph using adi no-os test environment
 
@@ -108,23 +107,23 @@ AD9363 initializes the normal graph using adi no-os test environment
 
 Pluto-uboot transplanted successfully
 
-![eth](images/pluto-system.png)
+![eth](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/pluto-system.png)
 
 Pluto firmware works fine
 
-![](images/IMG_8016.PNG)
+![](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/IMG_8016.PNG)
 
 Receive GSM signal normally
 
-![](images/iio.png)
+![](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/iio.png)
 
 Hack into AD9364 to receive FM signal
 
-![pj](images/pj.png)
+![pj](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/pj.png)
 
 Two PCBAs receive and send each other test
 
-![IMG_8018](images/IMG_8129.JPG)
+![IMG_8018](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/IMG_8129.JPG)
 
 PCBAs can be stacked on each other and connected through Gigabit switches and routers
 
@@ -132,7 +131,7 @@ PCBAs can be stacked on each other and connected through Gigabit switches and ro
 
 Support SDR-SHARP
 
-![sdrsharp](images/sdrsharp.jpg)
+![sdrsharp](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/sdrsharp.jpg)
 
 ##### 6.TO DO LIST
 
