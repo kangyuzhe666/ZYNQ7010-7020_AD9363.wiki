@@ -8,7 +8,7 @@
 ![img](https://img.shields.io/github/license/kangyuzhe666/ZYNQ7010-7020_AD9363.svg)
 [![img](https://img.shields.io/badge/link-996.icu-red.svg)](https://github.com/996icu/996.ICU)
 
-[中文](./README_CN.md) 
+[中文](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/wiki/%E4%B8%AD%E6%96%87) 
 ##  Open source SDR hardware based on ZYNQ+AD936X
 
 Project introduction video:
