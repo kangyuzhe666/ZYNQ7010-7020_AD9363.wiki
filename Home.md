@@ -103,7 +103,7 @@ Ethernet can work stably at 1000M (using single-arm routing for testing in the f
 
 AD9363 initializes the normal graph using adi no-os test environment
 
-<img src="images/csh.png" alt="eth" style="zoom:50%;" />
+<img src="https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/csh.png" alt="eth" style="zoom:50%;" />
 
 Pluto-uboot transplanted successfully
 
@@ -127,7 +127,7 @@ Two PCBAs receive and send each other test
 
 PCBAs can be stacked on each other and connected through Gigabit switches and routers
 
-![IMG_8018](images/IMG_8131.JPG)
+![IMG_8018](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363/blob/main/images/IMG_8131.JPG)
 
 Support SDR-SHARP
 
